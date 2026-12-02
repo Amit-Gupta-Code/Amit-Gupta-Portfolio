@@ -25,6 +25,7 @@ import { CertificationsSection } from "@/components/sections/Certifications";
 import { ContactSection } from "@/components/sections/Contact";
 import { Footer } from "@/components/layout/Footer";
 import { CursorGlow } from "@/components/ui/CursorGlow";
+import { OfferPopup } from "@/components/ui/OfferPopup";
 import { useScrollProgress } from "@/hooks";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -87,6 +88,8 @@ export default function App() {
       </main>
 
       <Footer />
+
+      <OfferPopup />
     </div>
   );
 }

@@ -109,7 +109,8 @@ export const SKILLS: Skill[] = [
 export const SERVICES: Service[] = [
   {
     title: "Full Stack SaaS Development",
-    description: "End-to-end scalable web applications built with Laravel & Next.js.",
+    problem: "Off-the-shelf tools don't fit your workflow, and monthly subscriptions keep piling up.",
+    description: "End-to-end scalable web applications built with Laravel & Next.js, made for exactly how your business works.",
     price: "Starts at ₹2,50,000 (~$3,000)",
     hourlyRate: "₹2,000/hr (~$24/hr)",
     timeline: "4-12 Weeks",
@@ -117,7 +118,8 @@ export const SERVICES: Service[] = [
   },
   {
     title: "Android App Development",
-    description: "Native performance and sleek design with Kotlin and Firebase.",
+    problem: "Customers expect an app. Without one, repeat orders go to competitors who have one.",
+    description: "Native performance and sleek design with Kotlin and Firebase, keeping your brand on their home screen.",
     price: "Starts at ₹1,50,000 (~$1,800)",
     hourlyRate: "₹1,800/hr (~$22/hr)",
     timeline: "6-10 Weeks",
@@ -125,10 +127,65 @@ export const SERVICES: Service[] = [
   },
   {
     title: "AI & Automation Solutions",
-    description: "Supercharge your business with AI workflows and automation bots.",
+    problem: "Repetitive manual work like data entry, replies and reports eats up your team's whole day.",
+    description: "AI workflows and automation bots that do the boring work 24/7, so your team can focus on growth.",
     price: "Starts at ₹75,000 (~$900)",
     hourlyRate: "₹2,500/hr (~$30/hr)",
     timeline: "2-4 Weeks",
     features: ["LLM Integration", "Workflow Automation", "Chatbots", "Data Extraction"]
+  },
+  {
+    title: "WhatsApp Business Automation",
+    problem: "Your staff answer the same customer questions on WhatsApp for hours, and leads slip through.",
+    description: "Official WhatsApp Cloud API setup with auto-replies, catalogs and campaigns that sell while you sleep.",
+    price: "Starts at ₹50,000 (~$600)",
+    hourlyRate: "₹2,000/hr (~$24/hr)",
+    timeline: "2-3 Weeks",
+    features: ["Official Cloud API", "Auto-Replies & Catalog", "Bulk Campaigns", "Shared Team Inbox"]
+  },
+  {
+    title: "E-Commerce Store",
+    problem: "You sell through Instagram DMs and calls: orders get lost, payments are chased by hand.",
+    description: "A Shopify or WooCommerce store with online payments and order tracking, open for business 24/7.",
+    price: "Starts at ₹40,000 (~$480)",
+    hourlyRate: "₹1,500/hr (~$18/hr)",
+    timeline: "2-4 Weeks",
+    features: ["Shopify / WooCommerce", "UPI & Razorpay Payments", "Order & Inventory Tracking", "Shipping Integration"]
+  },
+  {
+    title: "Custom CRM / ERP & Inventory",
+    problem: "Your business runs on Excel sheets and registers. Data gets lost and you have no live view of stock or sales.",
+    description: "One central system for billing, stock, staff and reports, accessible from any device.",
+    price: "Starts at ₹1,50,000 (~$1,800)",
+    hourlyRate: "₹2,000/hr (~$24/hr)",
+    timeline: "4-8 Weeks",
+    features: ["Billing & GST Invoices", "Stock Management", "Staff Roles & Permissions", "Reports Dashboard"]
+  },
+  {
+    title: "Business Website & Local SEO",
+    problem: "Customers can't find you on Google, so the leads go to your competitors instead.",
+    description: "A fast, mobile-first website optimised for Google search, built to turn visitors into enquiries.",
+    price: "Starts at ₹25,000 (~$300)",
+    hourlyRate: "₹1,200/hr (~$15/hr)",
+    timeline: "1-3 Weeks",
+    features: ["WordPress / Next.js Site", "Google Business & Local SEO", "Lead Capture Forms", "Speed Optimisation"]
+  },
+  {
+    title: "Booking & Appointment System",
+    problem: "Missed calls, double bookings and no-shows cost clinics, salons and studios money every day.",
+    description: "Online slot booking with advance payments and automatic reminders, so your calendar fills itself.",
+    price: "Starts at ₹60,000 (~$720)",
+    hourlyRate: "₹1,800/hr (~$22/hr)",
+    timeline: "2-4 Weeks",
+    features: ["Online Slot Booking", "WhatsApp / SMS Reminders", "Advance Payments", "Staff Calendar"]
+  },
+  {
+    title: "Website Maintenance & Rescue",
+    problem: "Your site is slow, broken or hacked, and the old developer has stopped answering.",
+    description: "I take over, fix what's broken and keep it secure, backed up and fast every month.",
+    price: "Starts at ₹10,000/month (~$120)",
+    hourlyRate: "₹1,500/hr (~$18/hr)",
+    timeline: "Ongoing · Monthly",
+    features: ["Bug Fixes & Updates", "Security & Backups", "Speed Optimisation", "Priority Support"]
   }
 ];

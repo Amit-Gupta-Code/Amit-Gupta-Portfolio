@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { SERVICES } from "@/constants";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Check, ArrowRight, Clock, MessageCircle } from "lucide-react";
+import { Check, ArrowRight, Clock, MessageCircle, AlertTriangle, Lightbulb } from "lucide-react";
 
 const WA_NUMBER = "919631116311";
 
@@ -26,17 +26,17 @@ export function ServicesSection() {
           <Badge className="mb-4">Solutions</Badge>
           <h2 className="font-display text-4xl md:text-6xl font-bold text-white mb-6">Premium Services</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto italic">
-            Tailored solutions for businesses that demand excellence and scalability.
+            Real business problems, solved with the right technology. Pick the one that hurts most.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {SERVICES.map((service, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.1 }}
+              transition={{ delay: (i % 3) * 0.1 }}
               viewport={{ once: true }}
               className={`p-8 rounded-3xl flex flex-col border transition-all ${
                 i === 1
@@ -45,8 +45,25 @@ export function ServicesSection() {
               }`}
             >
               <div className="mb-8">
-                <h4 className="text-2xl font-bold text-white mb-2">{service.title}</h4>
-                <p className="text-muted-foreground text-sm leading-relaxed">{service.description}</p>
+                <h4 className="text-2xl font-bold text-white mb-4">{service.title}</h4>
+
+                {/* Pain point */}
+                <div className="mb-3 rounded-2xl border border-red-500/20 bg-red-500/5 p-3">
+                  <p className="mb-1 flex items-center gap-1.5 text-[10px] font-mono font-semibold uppercase tracking-widest text-red-400">
+                    <AlertTriangle size={11} />
+                    The Problem
+                  </p>
+                  <p className="text-sm leading-relaxed text-white/75">{service.problem}</p>
+                </div>
+
+                {/* Solution */}
+                <div className="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-3">
+                  <p className="mb-1 flex items-center gap-1.5 text-[10px] font-mono font-semibold uppercase tracking-widest text-emerald-400">
+                    <Lightbulb size={11} />
+                    The Solution
+                  </p>
+                  <p className="text-sm leading-relaxed text-white/75">{service.description}</p>
+                </div>
               </div>
 
               <div className="mb-8 space-y-3">

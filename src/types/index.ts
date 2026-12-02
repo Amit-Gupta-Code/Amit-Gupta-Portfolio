@@ -20,6 +20,8 @@ export interface Skill {
 
 export interface Service {
   title: string;
+  /** The business pain point this service solves */
+  problem: string;
   description: string;
   price: string;
   hourlyRate: string;
