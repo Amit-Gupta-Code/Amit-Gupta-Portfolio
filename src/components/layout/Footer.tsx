@@ -96,6 +96,19 @@ export function Footer() {
                   <span className="block text-[11px]">Tech Provider</span>
                 </span>
               </div>
+
+              <div
+                role="img"
+                aria-label="GST registered and verified — GSTIN 10BVJPG2531F1Z9"
+                title="GST Registered Business"
+                className="h-12 inline-flex items-center gap-2 rounded-[13px] border border-white/20 bg-[#18181A] px-3"
+              >
+                <BadgeCheck size={22} className="text-green-500 shrink-0" aria-hidden="true" />
+                <span className="leading-tight text-white">
+                  <span className="block text-[11px] font-bold uppercase tracking-wider">GSTIN Verified</span>
+                  <span className="block text-[11px] font-mono tracking-wide">10BVJPG2531F1Z9</span>
+                </span>
+              </div>
             </div>
           </div>
 
