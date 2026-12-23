@@ -2,6 +2,72 @@ import { Project, Skill, Service } from "./types";
 
 export const PROJECTS: Project[] = [
   {
+    id: "8",
+    title: "DealZgo — Local Deals & Vouchers App",
+    description: "Hyperlocal deals marketplace on Android, iOS and the web. Shoppers find offers from nearby salons, restaurants, cafés and wellness studios, save vouchers to My DealZ, redeem them with a QR code at the counter and earn QiPoints. Partner businesses list deals and track saves, redemptions and repeat visits from a dashboard.",
+    image: "/projects/dealzgo-app.webp",
+    icon: "/projects/icons/dealzgo.webp",
+    platforms: ["Android", "iOS"],
+    tags: ["Android", "iOS", "QR Vouchers", "Rewards & Cashback", "Partner Dashboard"],
+    category: "Mobile Apps",
+    results: "Live on Google Play and the App Store, with a web platform for shoppers and partner businesses in Australia and India.",
+    country: "Australia & India",
+    playStore: "https://play.google.com/store/apps/details?id=com.dealzgo.mobile",
+    appStore: "https://apps.apple.com/app/dealzgo/id6826311130",
+    website: "https://dealzgo.com/"
+  },
+  {
+    id: "9",
+    title: "StarClub — Global Voice Chatroom",
+    description: "Social audio app with live voice rooms of up to 12 mic seats, direct messaging, animated virtual gifts, in-app games such as Ludo and Lucky Wheel, VIP membership with 100 levels, and a host & agency programme with daily tasks and leaderboards.",
+    image: "/projects/starclub.webp",
+    icon: "/projects/icons/starclub.webp",
+    platforms: ["Android"],
+    tags: ["React Native", "Firebase", "Live Audio", "Razorpay", "Play Billing"],
+    category: "Mobile Apps",
+    results: "Live on Google Play: real-time voice rooms, gifting and in-app purchases in one social app.",
+    country: "Global 🌍",
+    website: "https://starclubsupport.com/"
+  },
+  {
+    id: "10",
+    title: "DareLoop — Dream. Dare. Done.",
+    description: "AI-powered growth app that turns a goal into a day-by-day mission plan. Users complete one daily dare, post public proof on Instagram, YouTube, TikTok or X to keep their streak, earn XP, and grow through invite chains with friends, alongside challenges and workout tracking.",
+    image: "/projects/dareloop.webp",
+    icon: "/projects/icons/dareloop.webp",
+    platforms: ["Android"],
+    tags: ["Android", "AI Daily Plans", "Gamification", "Streaks & XP", "Referral Loops"],
+    category: "Mobile Apps",
+    results: "Live on Google Play: AI daily missions, public proof and viral invite loops in one app.",
+    country: "Global 🌍",
+    playStore: "https://play.google.com/store/apps/details?id=com.dareloop.app",
+    website: "https://dareloop.app/"
+  },
+  {
+    id: "1",
+    title: "VelqIp — Grocery Delivery App",
+    description: "A nutrition & wellness focused grocery delivery app — browse fresh produce, track macros, and get healthy groceries delivered to your door with real-time order tracking.",
+    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop&auto=format",
+    icon: "/projects/icons/velqip.webp",
+    platforms: ["Android"],
+    tags: ["Android", "Kotlin", "Firebase", "Laravel"],
+    category: "Mobile Apps",
+    results: "Live on Play Store — delivering nutrition-focused groceries with real-time tracking.",
+    country: "Australia 🇦🇺",
+    playStore: "https://play.google.com/store/apps/details?id=com.velqip.mobile"
+  },
+  {
+    id: "3",
+    title: "Indian Market E-Commerce App",
+    description: "Full-featured Android e-commerce app built for the Indian market — multi-vendor support, UPI & COD payments, regional language UI, and real-time order tracking.",
+    image: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=600&fit=crop&auto=format",
+    tags: ["Kotlin", "Firebase", "Laravel", "Razorpay"],
+    category: "Mobile Apps",
+    results: "End-to-end shopping experience with UPI payments and multi-vendor storefront.",
+    country: "India 🇮🇳",
+    demo: "#"
+  },
+  {
     id: "7",
     title: "WapDesk — WhatsApp & Instagram Marketing SaaS",
     description: "All-in-one workspace for Indian businesses — launch WhatsApp broadcast campaigns on the official Cloud API, auto-reply to Instagram comments and DMs with keyword triggers, and manage every customer conversation from a shared inbox. Available in English & Hindi.",
@@ -13,28 +79,6 @@ export const PROJECTS: Project[] = [
     demo: "https://prom.marketing/"
   },
   {
-    id: "8",
-    title: "DealZgo — Local Deals & Vouchers Platform",
-    description: "Local deals marketplace connecting shoppers with nearby salons, cafés, wellness studios and shops — browse offers, claim QR vouchers redeemed at the counter, and earn cashback, while partner businesses list deals to bring in new customers. Includes a companion mobile app.",
-    image: "/projects/dealzgo.webp",
-    tags: ["Marketplace", "QR Vouchers", "Cashback", "Partner Portal", "Mobile App"],
-    category: "Full Stack",
-    results: "Live platform helping local businesses attract customers through deals, vouchers and cashback.",
-    country: "Australia 🇦🇺",
-    demo: "https://dealzgo.com/"
-  },
-  {
-    id: "1",
-    title: "VelqIp — Grocery Delivery App",
-    description: "A nutrition & wellness focused grocery delivery app — browse fresh produce, track macros, and get healthy groceries delivered to your door with real-time order tracking.",
-    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop&auto=format",
-    tags: ["Android", "Kotlin", "Firebase", "Laravel"],
-    category: "Android",
-    results: "Live on Play Store — delivering nutrition-focused groceries with real-time tracking.",
-    country: "Australia 🇦🇺",
-    demo: "https://play.google.com/store/apps/details?id=com.velqip.mobile"
-  },
-  {
     id: "2",
     title: "Algo Trading Automation System",
     description: "Fully automated algorithmic trading platform with backtesting engine, real-time signal execution, risk management rules, and a live performance dashboard.",
@@ -43,17 +87,6 @@ export const PROJECTS: Project[] = [
     category: "AI Automation",
     results: "Automated trade execution with backtested strategy validation across historical market data.",
     country: "Germany 🇩🇪",
-    demo: "#"
-  },
-  {
-    id: "3",
-    title: "Indian Market E-Commerce App",
-    description: "Full-featured Android e-commerce app built for the Indian market — multi-vendor support, UPI & COD payments, regional language UI, and real-time order tracking.",
-    image: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=600&fit=crop&auto=format",
-    tags: ["Kotlin", "Firebase", "Laravel", "Razorpay"],
-    category: "Android",
-    results: "End-to-end shopping experience with UPI payments and multi-vendor storefront.",
-    country: "India 🇮🇳",
     demo: "#"
   },
   {

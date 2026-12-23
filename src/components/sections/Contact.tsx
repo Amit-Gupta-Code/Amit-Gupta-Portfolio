@@ -1,7 +1,7 @@
 import React, { useState, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import emailjs from "@emailjs/browser";
-import { Send, Mail, MapPin, SendHorizontal, MessageCircle, Linkedin, Github, Youtube, Twitter, Facebook, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { Send, Mail, MapPin, SendHorizontal, MessageCircle, Linkedin, Building2, Github, Youtube, Twitter, Facebook, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -110,12 +110,13 @@ export function ContactSection() {
               <div className="flex flex-wrap gap-3 pt-6">
                 {[
                   { href: "https://www.linkedin.com/in/amit-gupta-developer", icon: Linkedin, label: "LinkedIn" },
+                  { href: "https://www.linkedin.com/company/developer-bihar-wala", icon: Building2, label: "LinkedIn company page: Developer Bihar Wala" },
                   { href: "https://github.com/Amit-Gupta-Code",                  icon: Github,   label: "GitHub" },
                   { href: "https://www.youtube.com/@DeveloperBiharWala",       icon: Youtube,  label: "YouTube" },
                   { href: "https://x.com/AMIT5097",                            icon: Twitter,  label: "X" },
                   { href: "https://www.facebook.com/developerbiharwala",             icon: Facebook, label: "Facebook" },
                 ].map(({ href, icon: Icon, label }) => (
-                  <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
+                  <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
                     <Button variant="outline" size="icon" className="rounded-full w-12 h-12 border-white/10 hover:bg-brand-blue/10 hover:border-brand-blue/40 text-white transition-all">
                       <Icon size={18} />
                     </Button>

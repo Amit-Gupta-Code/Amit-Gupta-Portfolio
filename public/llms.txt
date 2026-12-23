@@ -31,9 +31,11 @@ Laravel, PHP, React, Next.js, Node.js, Android (Kotlin), Flutter, Python, FastAP
 
 ## Selected projects
 
+- DealZgo — Local deals & vouchers app (Australia & India): Android + iOS, QR vouchers, QiPoints rewards, partner dashboard. Google Play: https://play.google.com/store/apps/details?id=com.dealzgo.mobile · App Store: https://apps.apple.com/app/dealzgo/id6826311130 · Web: https://dealzgo.com/
+- StarClub — Global voice chatroom app (Android): React Native, Firebase, Razorpay, Play Billing — live voice rooms, virtual gifts, in-app games, VIP levels. https://starclubsupport.com/
+- DareLoop — AI daily-mission growth app (Android): AI day-by-day plans, public proof streaks, XP, referral loops. Google Play: https://play.google.com/store/apps/details?id=com.dareloop.app
 - VelqIp — Grocery Delivery App (Australia): Android, Kotlin, Firebase, Laravel. Live on Google Play: https://play.google.com/store/apps/details?id=com.velqip.mobile
 - WapDesk — WhatsApp & Instagram marketing SaaS for Indian businesses (India): WhatsApp campaigns on the official Cloud API, Instagram keyword auto-DMs, shared inbox, English & Hindi. Live: https://prom.marketing/
-- DealZgo — Local deals, vouchers & cashback platform (Australia): shopper marketplace, QR vouchers, partner portal, mobile app. Live: https://dealzgo.com/
 - Earnmet — Multi-tenant, multilanguage SaaS marketplace for digital products (India): Laravel. Live: https://earnmet.in/
 - Algo Trading Automation System (Germany): Python, FastAPI, React, Backtrader — automated execution with backtesting and risk management.
 - Indian Market E-Commerce App (India): Kotlin, Firebase, Laravel, Razorpay — multi-vendor, UPI & COD payments.
@@ -44,6 +46,7 @@ Laravel, PHP, React, Next.js, Node.js, Android (Kotlin), Flutter, Python, FastAP
 
 - GitHub: https://github.com/Amit-Gupta-Code
 - LinkedIn: https://www.linkedin.com/in/amit-gupta-developer
+- LinkedIn company page — Developer Bihar Wala: https://www.linkedin.com/company/developer-bihar-wala
 - YouTube — Developer Bihar Wala (coding tutorials): https://www.youtube.com/@DeveloperBiharWala
 - X (Twitter): https://x.com/AMIT5097
 - Facebook: https://www.facebook.com/developerbiharwala

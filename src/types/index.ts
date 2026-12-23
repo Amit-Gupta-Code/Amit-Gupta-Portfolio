@@ -4,11 +4,18 @@ export interface Project {
   description: string;
   image: string;
   tags: string[];
-  category: "Laravel" | "Android" | "AI Automation" | "Full Stack" | "SaaS" | "WordPress";
+  category: "Mobile Apps" | "Laravel" | "AI Automation" | "Full Stack" | "SaaS" | "WordPress";
   results: string;
   country?: string;
   github?: string;
   demo?: string;
+  /** App icon shown over the cover image. */
+  icon?: string;
+  /** Platforms the app ships on, shown as chips on the cover. */
+  platforms?: ("Android" | "iOS")[];
+  playStore?: string;
+  appStore?: string;
+  website?: string;
 }
 
 export interface Skill {

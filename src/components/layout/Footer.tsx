@@ -1,11 +1,12 @@
 import React from "react";
-import { Github, Linkedin, Youtube, Twitter, Heart, Facebook, Users, BadgeCheck } from "lucide-react";
+import { Github, Linkedin, Youtube, Twitter, Heart, Facebook, Users, BadgeCheck, Building2 } from "lucide-react";
 import { Separator } from "@/components/ui/separator";
 import { useVisitorCount } from "@/hooks";
 
 const socialLinks = [
   { Icon: Github, href: "https://github.com/Amit-Gupta-Code", label: "GitHub" },
   { Icon: Linkedin, href: "https://www.linkedin.com/in/amit-gupta-developer", label: "LinkedIn" },
+  { Icon: Building2, href: "https://www.linkedin.com/company/developer-bihar-wala", label: "LinkedIn company page: Developer Bihar Wala" },
   { Icon: Youtube, href: "https://www.youtube.com/@DeveloperBiharWala", label: "YouTube" },
   { Icon: Twitter, href: "https://x.com/AMIT5097", label: "X (Twitter)" },
   { Icon: Facebook, href: "https://www.facebook.com/developerbiharwala", label: "Facebook" },
@@ -52,11 +53,11 @@ export function Footer() {
               </span>
             </div>
             <p className="text-muted-foreground max-w-sm mb-8 leading-relaxed">
-              Senior Software Developer & Tech Consultant. Specializing in high-performance Laravel backends, native Android apps, AI Automation, and AI-driven automation systems.
+              Senior Software Developer & Tech Consultant. Building Android & iOS apps live on Google Play and the App Store, high-performance Laravel backends, and AI-driven automation systems.
             </p>
             <div className="flex flex-wrap gap-4">
               {socialLinks.map(({ Icon, href, label }) => (
-                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="p-3 glass rounded-xl text-muted-foreground hover:text-brand-blue hover:border-brand-blue transition-all">
+                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="p-3 glass rounded-xl text-muted-foreground hover:text-brand-blue hover:border-brand-blue transition-all">
                   <Icon size={20} />
                 </a>
               ))}
